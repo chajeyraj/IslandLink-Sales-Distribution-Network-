@@ -1,0 +1,7 @@
+{
+  "name": "IslandLink Sales Distribution Network (ISDN)",
+  "description": "A centralized island-wide sales distribution management system for retailers, RDCs, logistics, and head office.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
